@@ -72,3 +72,7 @@ Here are a few suggestions on what to do next if you're new to Netlify visual ed
 ## Support
 
 If you get stuck along the way, get help in our [support forums](https://answers.netlify.com/).
+
+## Product Concept: Privacy-First Social App
+
+Looking to build an Instagram-style app with stronger privacy and safety? See the spec here: [PRIVACY_FIRST_SOCIAL_APP_SPEC.md](./PRIVACY_FIRST_SOCIAL_APP_SPEC.md).
